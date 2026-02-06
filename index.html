@@ -1,57 +1,78 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TravelGo</title>
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <title>Book Catalogue</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
-<body class="bg-sky-50">
-
-  <!-- Header -->
-  <header class="bg-sky-600 text-white p-4 flex justify-between">
-    <h1 class="font-bold text-xl">TravelGo</h1>
-    <nav>
-      <a href="#" class="mr-4 hover:underline">Home</a>
-      <a href="#" class="mr-4 hover:underline">Places</a>
-      <a href="#" class="hover:underline">Contact</a>
-    </nav>
-  </header>
-
-  <!-- Hero -->
-  <section class="h-72 bg-sky-500 flex items-center justify-center">
-    <h2 class="text-white text-4xl font-bold text-center">
-      Travel With Comfort
-    </h2>
-  </section>
-
-  <!-- Places -->
-  <section class="p-6">
-    <h2 class="text-xl font-bold text-center mb-4">Popular Places</h2>
-
-    <div class="grid md:grid-cols-3 gap-4">
-      <div class="bg-white p-4 text-center rounded shadow">Paris</div>
-      <div class="bg-white p-4 text-center rounded shadow">Bali</div>
-      <div class="bg-white p-4 text-center rounded shadow">Dubai</div>
-    </div>
-  </section>
-
-  <!-- Simple Package -->
-  <section class="p-6 bg-white text-center">
-    <h2 class="text-xl font-bold mb-2">Special Package</h2>
-    <p class="mb-4">$799 – All Inclusive</p>
-    <button class="bg-sky-500 text-white px-6 py-2 rounded">
-      Book Now
-    </button>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-sky-600 text-white text-center p-3">
-    © 2026 TravelGo
-  </footer>
-
+<body>
+<!-- Header -->
+<table class="header">
+    <tr>
+        <td class="logo">Logo</td>
+        <td colspan="4" class="site-name">Web Site Name</td>
+    </tr>
+    <tr class="nav">
+        <td>Home</td>
+        <td>Login</td>
+        <td>Registration</td>
+        <td>Catalogue</td>
+        <td>Cart</td>
+    </tr>
+</table>
+<!-- Catalogue -->
+<table class="catalogue">
+    <tr>
+        <th>Category</th>
+        <th>Cover</th>
+        <th>Book Details</th>
+        <th>Price</th>
+        <th>Cart</th>
+    </tr>
+    <tr>
+        <td>CSE</td>
+        <td><img src="xml.jpg" alt="XML Book"></td>
+        <td>
+            Book: XML Bible <br>
+            Author: Winston <br>
+            Publisher: Wiley
+        </td>
+        <td>$40.5</td>
+        <td><button>Add to cart</button></td>
+    </tr>
+    <tr>
+        <td>ECE</td>
+        <td><img src="ai.jpg" alt="AI Book"></td>
+        <td>
+            Book: AI <br>
+            Author: S. Russel <br>
+            Publisher: Princeton Hall
+        </td>
+        <td>$63</td>
+        <td><button>Add to cart</button></td>
+    </tr>
+    <tr>
+        <td>EEE</td>
+        <td><img src="java.jpg" alt="Java Book"></td>
+        <td>
+            Book: Java 2 <br>
+            Author: Watson <br>
+            Publisher: BPB Publications
+        </td>
+        <td>$35.5</td>
+        <td><button>Add to cart</button></td>
+    </tr>
+    <tr>
+        <td>CIVIL</td>
+        <td><img src="html.jpg" alt="HTML Book"></td>
+        <td>
+            Book: HTML in 24 Hours <br>
+            Author: Sam Peter <br>
+            Publisher: Sam Publication
+        </td>
+        <td>$50</td>
+        <td><button>Add to cart</button></td>
+    </tr>
+</table>
 </body>
 </html>
