@@ -1,0 +1,40 @@
+ /* Hero section */
+section.h-72 {
+  background-size: cover;
+  background-position: center;
+}
+
+/* Hero text animation */
+section h2 {
+  animation: fade 1.5s ease-in;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Cards (places) */
+.grid div {
+  transition: 0.3s;
+}
+
+.grid div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px #ccc;
+}
+
+/* Button */
+button {
+  margin-top: 10px;
+  background-color: #38bdf8;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+button:hover {
+  background-color: #0284c7;
+}
+
